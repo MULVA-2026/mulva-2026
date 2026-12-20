@@ -6,128 +6,75 @@
   <meta name="description" content="MULVA 2026: Machine Unlearning for Language, Vision and AI — ICVGIP 2026 workshop">
   <title>Programme | MULVA 2026</title>
   <link rel="stylesheet" href="assets/style.css">
-
   <style>
-    /* Brand styling consistent across all pages */
     .header .brand {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      justify-content: center;
-      font-size: 28px;
-      font-weight: 800;
-      line-height: 1.15;
-      text-decoration: none;
+      display: flex; flex-direction: column; align-items: flex-start;
+      justify-content: center; font-size: 28px; font-weight: 800;
+      line-height: 1.15; text-decoration: none;
     }
-
     .header .brand small {
-      display: block;
-      margin-top: 5px;
-      font-size: 16px;
-      font-weight: 600;
-      line-height: 1.3;
+      display: block; margin-top: 5px; font-size: 16px;
+      font-weight: 600; line-height: 1.3;
     }
-
-    /* Full-width hero banner */
     .pagehero {
-      position: relative;
-      isolation: isolate;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      min-height: 330px;
-      padding: 58px clamp(24px, 6vw, 88px);
-      overflow: hidden;
-      color: #fff;
+      position: relative; isolation: isolate; display: flex;
+      flex-direction: column; justify-content: center; min-height: 330px;
+      padding: 58px clamp(24px, 6vw, 88px); overflow: hidden; color: #fff;
       background: #101a2a url("assets/mulva-hero.png") center 48% / cover no-repeat;
     }
-
     .pagehero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      background: linear-gradient(
-        90deg,
-        rgba(7, 16, 31, .88) 0%,
-        rgba(7, 16, 31, .68) 48%,
-        rgba(7, 16, 31, .25) 100%
-      );
+      content: ""; position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(90deg, rgba(7,16,31,.88) 0%,
+        rgba(7,16,31,.68) 48%, rgba(7,16,31,.25) 100%);
     }
-
     .pagehero .eyebrow {
-      margin: 0 0 14px;
-      color: #fff;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 3.2px;
-      text-transform: uppercase;
+      margin: 0 0 14px; color: #fff; font-size: 15px; font-weight: 700;
+      letter-spacing: 3.2px; text-transform: uppercase;
     }
-
     .pagehero h1 {
-      max-width: 900px;
-      margin: 0 0 14px;
-      color: #fff;
-      font-size: clamp(42px, 6vw, 68px);
-      line-height: 1.08;
+      max-width: 900px; margin: 0 0 14px; color: #fff;
+      font-size: clamp(42px, 6vw, 68px); line-height: 1.08;
     }
-
     .pagehero > p:last-child {
-      max-width: 760px;
-      margin: 0;
-      color: #fff;
-      font-size: clamp(17px, 2vw, 21px);
-      line-height: 1.6;
+      max-width: 760px; margin: 0; color: #fff;
+      font-size: clamp(17px, 2vw, 21px); line-height: 1.6;
     }
-
-    .schedule .slot p {
-      margin-bottom: 0;
+    .session-chair {
+      margin: 0 0 22px; padding: 16px 20px;
+      border-left: 4px solid #7041a6; border-radius: 10px;
+      background: #f0f3ff; color: #182747; font-size: 16px; line-height: 1.6;
     }
-
+    .session-chair strong { color: #45216f; }
+    .schedule .slot p { margin-bottom: 0; }
+    .schedule .slot .speaker-detail {
+      margin-top: 7px; color: #465574;
+    }
+    .schedule .slot .talk-title {
+      margin-top: 7px; font-style: italic; color: #182747;
+    }
     @media (max-width: 640px) {
-      .header .brand {
-        font-size: 24px;
-      }
-
-      .header .brand small {
-        font-size: 14px;
-      }
-
+      .header .brand { font-size: 24px; }
+      .header .brand small { font-size: 14px; }
       .pagehero {
-        min-height: 290px;
-        padding: 42px 24px;
+        min-height: 290px; padding: 42px 24px;
         background-position: 58% center;
       }
-
       .pagehero::before {
-        background: linear-gradient(
-          90deg,
-          rgba(7, 16, 31, .9),
-          rgba(7, 16, 31, .58)
-        );
+        background: linear-gradient(90deg, rgba(7,16,31,.9), rgba(7,16,31,.58));
       }
-
-      .pagehero .eyebrow {
-        font-size: 13px;
-        letter-spacing: 2.4px;
-      }
-
-      .pagehero h1 {
-        font-size: clamp(36px, 10vw, 48px);
-      }
+      .pagehero .eyebrow { font-size: 13px; letter-spacing: 2.4px; }
+      .pagehero h1 { font-size: clamp(36px, 10vw, 48px); }
+      .session-chair { padding: 14px 16px; }
     }
   </style>
 </head>
-
 <body>
   <header class="header">
     <a class="brand" href="index.html">
       <span>MULVA</span>
       <small>ICVGIP 2026 Workshop</small>
     </a>
-
     <button class="toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-
     <nav class="nav">
       <a href="index.html">Home</a>
       <a href="speakers.html">Speakers</a>
@@ -138,90 +85,84 @@
       <a href="contact.html">Contact</a>
     </nav>
   </header>
-
   <main>
     <section class="pagehero">
       <p class="eyebrow">ICVGIP 2026 Workshop</p>
       <h1>Workshop Programme</h1>
       <p>A half-day format combining invited talks, research presentations and interactive discussion</p>
     </section>
-
     <section class="section content">
+      <div class="session-chair">
+        <strong>Workshop Session Chair:</strong>
+        Biswajit Chatterjee, TCS Research
+      </div>
       <div class="schedule">
-
         <div class="slot">
-          <time>05 min</time>
+          <time>10:00 AM – 10:10 AM</time>
           <div>
-            <h2>Welcome and Introduction</h2>
-            <p>Workshop overview and opening remarks</p>
+            <h2>1. Welcome &amp; Introduction</h2>
+            <p>Opening remarks and workshop introduction</p>
+            <p class="speaker-detail">Prof. (Dr.) Sriparna Saha, IIT Patna</p>
           </div>
         </div>
-
         <div class="slot">
-          <time>30 min</time>
+          <time>10:10 AM – 10:50 AM</time>
           <div>
-            <h2>Invited Talk I</h2>
-            <p>Foundations and Recent Advances in Machine Unlearning</p>
+            <h2>2. Invited Talk I</h2>
+            <p class="speaker-detail">Dr. Rajat Pal, TCS Research</p>
+            <p class="talk-title">Title: TBD</p>
           </div>
         </div>
-
         <div class="slot">
-          <time>30 min</time>
+          <time>10:50 AM – 11:30 AM</time>
           <div>
-            <h2>Invited Talk II</h2>
-            <p>Unlearning in Vision, Language, and Foundation Models</p>
+            <h2>3. Invited Talk II</h2>
+            <p class="speaker-detail">Prof. (Dr.) Animesh Mukherjee, IIT Kharagpur</p>
+            <p class="talk-title">Title: “Steering AI toward safety”</p>
           </div>
         </div>
-
         <div class="slot">
-          <time>15 min</time>
+          <time>11:30 AM – 11:45 AM</time>
+          <div><h2>4. Tea Break</h2></div>
+        </div>
+        <div class="slot">
+          <time>11:45 AM – 12:10 PM</time>
           <div>
-            <h2>Break</h2>
+            <h2>5. Accepted Paper Presentation Session I</h2>
+            <p>Paper ID, title, author and presentation timing: TBD</p>
           </div>
         </div>
-
         <div class="slot">
-          <time>45 min</time>
+          <time>12:10 PM – 12:50 PM</time>
           <div>
-            <h2>Contributed Research Presentations</h2>
-            <p>Selected research papers and contributions, subject to conference policy</p>
+            <h2>6. Panel Discussion</h2>
+            <p><strong>Topic:</strong> TBD</p>
+            <p class="speaker-detail"><strong>Panellists:</strong> TBD</p>
+            <p class="speaker-detail"><strong>Moderator:</strong> TBD</p>
           </div>
         </div>
-
         <div class="slot">
-          <time>25 min</time>
+          <time>12:50 PM – 01:10 PM</time>
           <div>
-            <h2>Panel Discussion</h2>
-            <p>“Can We Really Make AI Forget?”</p>
+            <h2>7. Accepted Paper Presentation Session II</h2>
+            <p>Paper ID, title, author and presentation timing: TBD</p>
           </div>
         </div>
-
         <div class="slot">
-          <time>25 min</time>
+          <time>01:10 PM – 01:15 PM</time>
           <div>
-            <h2>Interactive Discussion</h2>
-            <p>Benchmarks, evaluation and open problems</p>
+            <h2>8. Closing Remarks</h2>
+            <p class="speaker-detail">Dr. Tirthankar Dasgupta, TCS Research</p>
           </div>
         </div>
-
-        <div class="slot">
-          <time>05 min</time>
-          <div>
-            <h2>Closing Remarks</h2>
-            <p>Summary and community roadmap</p>
-          </div>
-        </div>
-
       </div>
     </section>
   </main>
-
   <footer class="footer">
     <strong>MULVA 2026</strong>
     <span>ICVGIP 2026 Workshop</span>
     <span>Machine Unlearning for Language, Vision and AI</span>
   </footer>
-
   <script src="assets/site.js"></script>
 </body>
 </html>
