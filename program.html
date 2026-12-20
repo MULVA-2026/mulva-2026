@@ -45,6 +45,44 @@
       background: #f0f3ff; color: #182747; font-size: 16px; line-height: 1.6;
     }
     .session-chair strong { color: #45216f; }
+
+    /* Larger, more readable typography across the programme page */
+    body { font-size: 25.5px; }
+    .header .brand { font-size: 42px; }
+    .header .brand small { font-size: 24px; }
+    .nav a { font-size: 21px; }
+    .pagehero .eyebrow { font-size: 22.5px; }
+    .pagehero h1 { font-size: clamp(63px, 9vw, 102px); }
+    .pagehero > p:last-child { font-size: clamp(25.5px, 3vw, 31.5px); }
+    .session-chair { font-size: 24px; }
+    .schedule .slot time {
+      white-space: nowrap;
+      display: block;
+      min-width: 230px;
+      flex: 0 0 230px;
+      font-size: 1.5em;
+    }
+    .schedule .slot h2 { font-size: 1.5em; line-height: 1.25; }
+    .schedule .slot p { font-size: 1.5em; line-height: 1.5; }
+    .footer { font-size: 1.5em; }
+
+    @media (max-width: 640px) {
+      body { font-size: 22.5px; }
+      .header .brand { font-size: 36px; }
+      .header .brand small { font-size: 21px; }
+      .nav a { font-size: 19.5px; }
+      .pagehero .eyebrow { font-size: 19.5px; }
+      .pagehero h1 { font-size: clamp(54px, 15vw, 72px); }
+      .pagehero > p:last-child { font-size: 25.5px; }
+      .schedule .slot time {
+        min-width: 0;
+        flex: initial;
+        font-size: 1.35em;
+      }
+      .schedule .slot h2 { font-size: 1.35em; }
+      .schedule .slot p { font-size: 1.35em; }
+    }
+
     .schedule .slot p { margin-bottom: 0; }
     .schedule .slot .speaker-detail {
       margin-top: 7px; color: #465574;
